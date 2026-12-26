@@ -1,0 +1,8 @@
+﻿NAME                             IMAGE                          COMMAND                  SERVICE           CREATED          STATUS          PORTS
+campus-space-booking-db-1        mysql:8.4                      "docker-entrypoint.sΓÇª"   booking-db        17 minutes ago   Up 17 minutes   3306/tcp, 33060/tcp
+campus-space-booking-service-1   campus-space-booking-service   "docker-entrypoint.sΓÇª"   booking-service   17 minutes ago   Up 17 minutes   
+campus-space-frontend-1          campus-space-frontend          "docker-entrypoint.sΓÇª"   frontend          17 minutes ago   Up 17 minutes   0.0.0.0:5173->5173/tcp, [::]:5173->5173/tcp
+campus-space-gateway-1           campus-space-gateway           "docker-entrypoint.sΓÇª"   gateway           17 minutes ago   Up 17 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+campus-space-rabbitmq-1          rabbitmq:3-management-alpine   "docker-entrypoint.sΓÇª"   rabbitmq          17 minutes ago   Up 17 minutes   0.0.0.0:15672->15672/tcp, [::]:15672->15672/tcp
+campus-space-room-db-1           postgres:17-alpine             "docker-entrypoint.sΓÇª"   room-db           17 minutes ago   Up 17 minutes   5432/tcp
+campus-space-room-service-1      campus-space-room-service      "python -u app.py"       room-service      17 minutes ago   Up 10 minutes   

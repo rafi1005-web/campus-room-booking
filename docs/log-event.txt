@@ -1,0 +1,11 @@
+﻿
+booking-service-1  | {"time":"2026-12-26T05:32:53.392Z","level":"info","service":"booking-service","event":"event_published","type":"booking.confirmed"}
+room-service-1     | {"time": "2026-12-26T05:32:53.396916+00:00", "level": "info", "service": "room-service", "event": "booking.confirmed", "booking_id": 1, "request_id": "f16d9e7c-2aa3-403a-b66a-6a5255c3b4ff"}
+booking-service-1  | {"time":"2026-12-26T05:34:26.706Z","level":"info","service":"booking-service","event":"event_published","type":"booking.cancelled"}
+room-service-1     | {"time": "2026-12-26T05:36:42.749889+00:00", "level": "info", "service": "room-service", "event": "booking.cancelled", "booking_id": 1, "request_id": "3c2d5e55-205c-4b7d-9242-0ac23e6a8be8"}
+room-service-1     | {"time": "2026-12-26T05:38:57.100505+00:00", "level": "info", "service": "room-service", "event": "booking.confirmed", "booking_id": 2, "request_id": "21fa9287-9b90-4826-905f-2eca7c26d36e"}
+room-service-1     | {"time": "2026-12-26T05:43:59.127539+00:00", "level": "info", "service": "room-service", "event": "booking.cancelled", "booking_id": 2, "request_id": "7040dec8-6a47-4cef-87ea-022bd0686246"}
+booking-service-1  | {"time":"2026-12-26T05:38:57.094Z","level":"info","service":"booking-service","event":"event_published","type":"booking.confirmed"}
+booking-service-1  | {"time":"2026-12-26T05:43:59.123Z","level":"info","service":"booking-service","event":"event_published","type":"booking.cancelled"}
+
+

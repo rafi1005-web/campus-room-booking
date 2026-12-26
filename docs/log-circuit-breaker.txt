@@ -1,0 +1,51 @@
+﻿
+booking-service-1  | {"time":"2026-12-26T05:34:33.723Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"a04d848d-8b24-4a02-995c-267aa483abf3","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:36.024Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"a04d848d-8b24-4a02-995c-267aa483abf3","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:36.857Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"442293e3-d813-4668-8e37-8ec708e729bd","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:38.626Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"a04d848d-8b24-4a02-995c-267aa483abf3","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:39.158Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"442293e3-d813-4668-8e37-8ec708e729bd","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:40.955Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"18816a2b-f89a-4ac4-ad75-4021dac41af2","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:41.758Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"442293e3-d813-4668-8e37-8ec708e729bd","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:42.119Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"168a2e08-35fa-4e75-9024-30f5ed1820f0","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:43.256Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"18816a2b-f89a-4ac4-ad75-4021dac41af2","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:43.568Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"3059c9ac-17b1-4a4a-a6f0-44616fc696c7","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:44.419Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"168a2e08-35fa-4e75-9024-30f5ed1820f0","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:45.857Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"18816a2b-f89a-4ac4-ad75-4021dac41af2","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:45.868Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"3059c9ac-17b1-4a4a-a6f0-44616fc696c7","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:46.758Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"18816a2b-f89a-4ac4-ad75-4021dac41af2"}
+booking-service-1  | {"time":"2026-12-26T05:34:46.870Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"08d4e6b9-b060-4336-89a1-3826f07bfaa7","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:47.021Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"168a2e08-35fa-4e75-9024-30f5ed1820f0","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:47.752Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"2ed22080-c2b0-4859-9326-f7b57dd2de83"}
+booking-service-1  | {"time":"2026-12-26T05:34:47.922Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"168a2e08-35fa-4e75-9024-30f5ed1820f0"}
+booking-service-1  | {"time":"2026-12-26T05:34:48.075Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"594eb2aa-be47-4ab0-bb85-106229f9e8d4","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:48.469Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"3059c9ac-17b1-4a4a-a6f0-44616fc696c7","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:49.117Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"abf87d62-ef38-4f09-bef6-0280147e7c48"}
+booking-service-1  | {"time":"2026-12-26T05:34:49.172Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"08d4e6b9-b060-4336-89a1-3826f07bfaa7","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:49.370Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"3059c9ac-17b1-4a4a-a6f0-44616fc696c7"}
+booking-service-1  | {"time":"2026-12-26T05:34:50.376Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"594eb2aa-be47-4ab0-bb85-106229f9e8d4","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:51.773Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"08d4e6b9-b060-4336-89a1-3826f07bfaa7","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:52.674Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"08d4e6b9-b060-4336-89a1-3826f07bfaa7"}
+booking-service-1  | {"time":"2026-12-26T05:34:52.853Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"e6c69fd5-208a-47eb-a5f4-2d0f9c66d4ec"}
+booking-service-1  | {"time":"2026-12-26T05:34:52.976Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"594eb2aa-be47-4ab0-bb85-106229f9e8d4","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:34:53.877Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"594eb2aa-be47-4ab0-bb85-106229f9e8d4"}
+booking-service-1  | {"time":"2026-12-26T05:34:56.940Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"1e469565-dd3d-4d0d-9f38-e1df3ab37dd0"}
+booking-service-1  | {"time":"2026-12-26T05:34:58.749Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"de04a645-cfdc-4217-98dd-2c0c50b6ecf0"}
+booking-service-1  | {"time":"2026-12-26T05:35:01.583Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"f27cabc1-1a20-416b-a32e-2502050d332e"}
+booking-service-1  | {"time":"2026-12-26T05:35:06.286Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"c03f24ec-f278-4600-ba69-898118f9791d"}
+booking-service-1  | {"time":"2026-12-26T05:35:37.845Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"c3c1a30a-9e78-4f39-a9cb-a3978192dbcb","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:40.146Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"c3c1a30a-9e78-4f39-a9cb-a3978192dbcb","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:42.745Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"c3c1a30a-9e78-4f39-a9cb-a3978192dbcb","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:43.646Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"c3c1a30a-9e78-4f39-a9cb-a3978192dbcb"}
+booking-service-1  | {"time":"2026-12-26T05:35:44.320Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"caa38f64-07a4-487d-838a-25ee56b8cca1"}
+booking-service-1  | {"time":"2026-12-26T05:35:45.526Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"46367317-7d49-4585-9d97-62439fd753a5","attempt":1,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.126Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"4bef9e9a-80ef-45d6-982d-7fb15d363978"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.128Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"7918575f-b6a4-4272-a369-8f4af04882a5"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.138Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"c827e710-ed36-4f5f-ae08-fcd55ca3ab84"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.149Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"8703091c-12c0-4a55-b541-c78fbcd5b640"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.158Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"90571ca3-5d23-4a6d-b0c4-dfb03dccbdb3"}
+booking-service-1  | {"time":"2026-12-26T05:35:46.165Z","level":"warn","service":"booking-service","event":"circuit_open","requestId":"c23397de-3734-4878-a1a0-b52a1a677fb5"}
+booking-service-1  | {"time":"2026-12-26T05:35:47.828Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"46367317-7d49-4585-9d97-62439fd753a5","attempt":2,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:50.429Z","level":"warn","service":"booking-service","event":"room_call_failed","requestId":"46367317-7d49-4585-9d97-62439fd753a5","attempt":3,"error":"The operation was aborted due to timeout"}
+booking-service-1  | {"time":"2026-12-26T05:35:51.330Z","level":"error","service":"booking-service","event":"circuit_opened","requestId":"46367317-7d49-4585-9d97-62439fd753a5"}
+
+
